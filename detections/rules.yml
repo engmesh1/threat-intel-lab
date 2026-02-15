@@ -1,0 +1,25 @@
+rules:
+  - id: BRUTE_FORCE_ADMIN
+    title: "Potential brute force on admin"
+    severity: high
+    match:
+      event_type: login_failed
+      user: admin
+    threshold:
+      count: 3
+      window_seconds: 60
+    group_by: [ip, host, user]
+
+  - id: SQLI_QUERY_STRING
+    title: "SQL injection pattern in web query string"
+    severity: high
+    match_contains:
+      path: ["' OR 1=1", "--", "UNION SELECT"]
+    group_by: [ip, host]
+
+  - id: SUSPICIOUS_DB_QUERY
+    title: "Suspicious DB query pattern"
+    severity: medium
+    match_contains:
+      query: ["OR 1=1", "--", "UNION SELECT"]
+    group_by: [ip, host]

@@ -1,0 +1,8 @@
+{"ts":"2026-02-15T17:01:10Z","source":"auth","host":"web-01","event_type":"login_failed","user":"admin","ip":"185.44.12.9"}
+{"ts":"2026-02-15T17:01:14Z","source":"auth","host":"web-01","event_type":"login_failed","user":"admin","ip":"185.44.12.9"}
+{"ts":"2026-02-15T17:01:20Z","source":"auth","host":"web-01","event_type":"login_failed","user":"admin","ip":"185.44.12.9"}
+{"ts":"2026-02-15T17:02:05Z","source":"web","host":"web-01","event_type":"http_request","path":"/login","method":"POST","status":401,"ip":"185.44.12.9","user_agent":"curl/8.1.0"}
+{"ts":"2026-02-15T17:04:43Z","source":"web","host":"web-01","event_type":"http_request","path":"/search?q=' OR 1=1 --","method":"GET","status":200,"ip":"185.44.12.9","user_agent":"Mozilla/5.0"}
+{"ts":"2026-02-15T17:05:10Z","source":"db","host":"db-01","event_type":"db_query","user":"app","query":"SELECT * FROM users WHERE username='' OR 1=1 --'","ip":"185.44.12.9"}
+{"ts":"2026-02-15T17:06:02Z","source":"auth","host":"web-01","event_type":"login_success","user":"admin","ip":"185.44.12.9"}
+{"ts":"2026-02-15T17:06:45Z","source":"system","host":"web-01","event_type":"process_start","process":"bash","parent":"sshd","user":"admin","ip":"185.44.12.9"}
